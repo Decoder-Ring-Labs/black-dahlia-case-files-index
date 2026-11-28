@@ -1,0 +1,52 @@
+{
+  "title": "Black Dahlia Case Files (Elizabeth Short): Full LightOnOCR Text and Multi-Agency Provenance Index",
+  "upload_type": "dataset",
+  "description": "Full LightOnOCR-cleaned text and document-level index across 354 public records (352 full-text records; 1,229 pages; 2,145,502 characters; 2 modern Feb 5, 2006 New York Times clippings omit text) spanning the FBI Vault Black Dahlia release, LAPD disclosures, and LA County District Attorney CPRA request 2026-0914-0931 (where 99.59% of official pages carry zero embedded text). Includes exact PDF page provenance. Published by Decoder Ring Labs, LLC (The Octopus Files). Canonical cabinet guide: https://theoctopusfiles.com/cabinets/black-dahlia/ | Open datasets hub: https://theoctopusfiles.com/datasets/ | Website: https://theoctopusfiles.com/",
+  "creators": [
+    {
+      "name": "Billiot, Joseph",
+      "affiliation": "Decoder Ring Labs, LLC (The Octopus Files)"
+    }
+  ],
+  "keywords": [
+    "FOIA",
+    "CPRA",
+    "FBI Vault",
+    "Black Dahlia",
+    "Elizabeth Short",
+    "LAPD",
+    "declassified documents",
+    "OCR",
+    "LightOnOCR",
+    "The Octopus Files"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://theoctopusfiles.com/cabinets/black-dahlia/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/datasets/black-dahlia/",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/jdbillio/black-dahlia-case-files-index",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/",
+      "relation": "isPartOf",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Underlying U.S. federal government records are public domain (17 U.S.C. \u00a7 105); LAPD and Los Angeles County District Attorney records obtained as California public disclosures (CPRA 2026-0914-0931). Two modern February 2006 newspaper clippings omit text. Segmentation, titles, page provenance, and cleaned OCR dataset licensed CC BY 4.0 by Decoder Ring Labs, LLC."
+}
