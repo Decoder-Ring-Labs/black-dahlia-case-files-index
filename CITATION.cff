@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Black Dahlia Case Files Index (Elizabeth Short — FBI, LAPD, LADA)"
+message: "If you use this archival index, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Decoder Ring Labs, LLC"
+    website: "https://decoderringlabs.com"
+repository-code: "https://github.com/Decoder-Ring-Labs/black-dahlia-case-files-index"
+url: "https://theoctopusfiles.com/cabinets/black-dahlia/"
+license: CC-BY-4.0
